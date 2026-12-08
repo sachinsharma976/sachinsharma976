@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Sachin 👋
 
-<!--
-**sachinsharma976/sachinsharma976** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer at Ken Research, Gurgaon. I lead a tech team of 6 and work on kenresearch.com.
 
-Here are some ideas to get you started:
+**Stack:** React.js · Next.js · Node.js · MongoDB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- [Phantom-Bug-Fixer](https://github.com/sachinsharma976/Phantom-Bug-Fixer): an AI agent that pulls bugs from a Jira board and fixes them
+- [JIRA-ticket-creator](https://github.com/sachinsharma976/JIRA-ticket-creator): an app that creates tickets on your Jira board
+
+**Previously:** Kellton, where I worked on the HUMBL NFT marketplace (smart contracts, React, backend)
+
+[LinkedIn](https://linkedin.com/in/sachinsharma976)
